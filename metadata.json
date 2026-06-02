@@ -1,0 +1,6 @@
+{
+  "name": "Stunny",
+  "description": "An intelligent priority matrix and integrated calendar designed to optimize your task workflows and focus patterns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
